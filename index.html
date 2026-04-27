@@ -8,8 +8,10 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap"
         rel="stylesheet">
-
+    
 </head>
+
+
 <body>
    <header>
 
@@ -33,27 +35,210 @@
             <h2>Tennis is not just a game.</h2>
             <h2>It is strategy, precision, and focus.</h2>
             <h3>Discover the world of tennis — from basic rules to legendary players and essential gear.</h3>
-            <button class="btn-hero" id="openModal">Learn More</button>
+            <button data-modal-open="modal1" class="btn-hero">Learn More</button>
+            
+            <div class="backdrop is-hidden" data-modal="modal1">
+                <div class="modal">
+                    <button class="modal-close" data-modal-close>&times;</button>
+            
+                    <h2 class="modal-title">About AcePoint</h2>
+            
+                    <p class="modal-text">
+                        AcePoint is a simple and informative website created for anyone interested in tennis.
+                        Whether you are a beginner or just curious about the sport, this platform gives you
+                        a clear introduction to the basics of tennis, famous players, and essential equipment.
+                    </p>
+            
+                    <p class="modal-text">
+                        Our goal is to make tennis easy to understand and accessible to everyone.
+                        You do not need any prior experience — just interest and curiosity.
+                    </p>
+            
+                    <button class="modal-btn" data-modal-close>
+                        Explore Tennis
+                    </button>
+                </div>
+            </div>
         </article>
 
     </section>
 
     <section class="about" id="about">
 
-        <article class="about-tennis">
-            
+        <article class="about-content">
             <h2>What is Tennis?</h2>
             <p>Tennis is a sport played between two or four players who hit a ball over a net using a racket.</p>
             <p>The main objective is to score points by making the ball land in the opponent’s court in a way that they cannot return it.</p>
             <p>It combines physical skill, quick thinking, and strategy, making it one of the most dynamic sports in the world.</p>
-        
-            <button class="btn-about">Learn More</button>
+            <button data-modal-open="modal2" class="btn-about">Learn More</button>
+
+            <div class="backdrop is-hidden" data-modal="modal2">
+                <div class="modal">
+                    <button class="modal-close" data-modal-close>&times;</button>
+            
+                    <h2 class="modal-title">Basic Rules of Tennis</h2>
+            
+                    <p class="modal-text">
+                        A tennis match is divided into sets, and each set consists of games. To win a game, a player must score at least four
+                        points: 15, 30, 40, and then game point.
+                        Players take turns serving the ball. The serve must land in the correct service box. If the opponent fails to return the
+                        ball within the boundaries of the court, the server wins the point.
+                    </p>
+            
+                    <p class="modal-text">
+                        Matches can be played in different formats, but most commonly, a player needs to win two or three sets to win the match.
+                    </p>
+            
+                    <button class="modal-btn" data-modal-close>
+                        Return to home page
+                    </button>
+                </div>
+            </div>
         </article>
     </section>
 
+    <section class="players" id="players">
+        <h2 class="section-title">Legendary Players</h2>
+    
+        <div class="players-grid">
+            <article class="player-card">
+                <img src="img/Novak Djokovic.webp" alt="Novak Djokovic">
+                <h3>Novak Djokovic</h3>
+                <p>One of the most successful players in tennis history, known for his flexibility and mental strength.</p>
+            </article>
+    
+            <article class="player-card">
+                <img src="img/Rafael Nadal.webp" alt="Rafael Nadal">
+                <h3>Rafael Nadal</h3>
+                <p>Famous for his dominance on clay courts and incredible endurance.</p>
+            </article>
+    
+            <article class="player-card">
+                <img src="img/Roger Federer.webp" alt="Roger Federer">
+                <h3>Roger Federer</h3>
+                <p>Roger Federer remains one of tennis’s greatest icons.</p>
+            </article>
+        </div>
+    
+        <button data-modal-open="modal3" class="btn-about">Player Profile</button>
 
+        <div class="backdrop is-hidden" data-modal="modal3">
+            <div class="modal">
+                <button class="modal-close" data-modal-close>&times;</button>
+    
+                <h2 class="modal-title">Player Profile</h2>
+    
+                <p class="modal-text">
+                    These legendary athletes changed the history of tennis through discipline,
+                    skill, and consistency. Their achievements continue to inspire millions of players worldwide.
+                </p>
+    
+                <p class="modal-text">
+                    Their playing styles are unique, but all share one thing — excellence on court.
+                </p>
+    
+                <button class="modal-btn" data-modal-close>
+                    Close
+                </button>
+            </div>
+        </div>
+    </section>
+    
+    
+    <section class="equipment" id="equipment">
+        <div class="equipment-content">
+            <h2>Essential Tennis Equipment</h2>
+    
+            <div class="equipment-grid">
+                <article class="equipment-card">
+                    <h3>Racket</h3>
+                    <p>A well-balanced racket improves control, power, and comfort.</p>
+                </article>
+    
+                <article class="equipment-card">
+                    <h3>Balls</h3>
+                    <p>Different surfaces require different tennis balls for best performance.</p>
+                </article>
+    
+                <article class="equipment-card">
+                    <h3>Clothing</h3>
+                    <p>Comfortable sportswear helps movement and keeps players focused.</p>
+                </article>
+            </div>
+    
+            <button data-modal-open="modal4" class="btn-hero">How to Choose</button>
+    
+            <div class="backdrop is-hidden" data-modal="modal4">
+                <div class="modal">
+                    <button class="modal-close" data-modal-close>&times;</button>
+    
+                    <h2 class="modal-title">How to Choose Equipment</h2>
+    
+                    <p class="modal-text">
+                        Choosing the right racket is important for comfort and performance.
+                        Beginners usually benefit from lighter rackets with balanced control.
+                    </p>
+    
+                    <p class="modal-text">
+                        Good shoes, breathable clothing, and quality tennis balls
+                        can greatly improve your overall experience on court.
+                    </p>
+    
+                    <button class="modal-btn" data-modal-close>
+                        Got it
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    
+    <section class="contact" id="contact">
+        <div class="contact-box">
+            <h2>Get in Touch</h2>
+            <p>Have questions or want to learn more about tennis?</p>
+    
+            <form class="contact-form">
+                <input type="text" placeholder="Your Name">
+                <input type="email" placeholder="Your Email">
+                <textarea placeholder="Your Message"></textarea>
+                <button type="submit" class="btn-about">Send Message</button>
+            </form>
+        </div>
+    </section>
 
 
    </main>
+
+<script>
+    const openButtons = document.querySelectorAll("[data-modal-open]");
+    const closeButtons = document.querySelectorAll("[data-modal-close]");
+
+    openButtons.forEach(button => {
+        button.addEventListener("click", () => {
+            const modalName = button.dataset.modalOpen;
+            const modal = document.querySelector(
+                `[data-modal="${modalName}"]`
+            );
+
+            modal.classList.remove("is-hidden");
+        });
+    });
+
+    closeButtons.forEach(button => {
+        button.addEventListener("click", () => {
+            button.closest(".backdrop").classList.add("is-hidden");
+        });
+    });
+
+    document.querySelectorAll(".backdrop").forEach(backdrop => {
+        backdrop.addEventListener("click", e => {
+            if (e.target === backdrop) {
+                backdrop.classList.add("is-hidden");
+            }
+        });
+    });
+</script>
+
 </body>
 </html>
